@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Delicious Bites Restaurant</title>
+    <style>
+        body {
+            background-color: aquamarine;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #ff6347;
+            color: white;
+            padding: 1px;
+            text-align: center;
+        }
+
+        nav {
+            background: #c89595;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(157, 227, 27);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff6347;
+        }
+
+        section {
+            padding: 15px;
+        }
+
+        h2 {
+            color: rgb(227, 81, 188);
+            border-bottom: 2px solid #ff6347;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        ol {
+            margin: 10px;
+            padding-left: 20px;
+
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #ddd;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #ff6347;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f2f2f2;
+        }
+
+        form {
+            background: white;
+            padding: 20px 40px 20px 20px;
+            border: 1px solid #ddd;
+            max-width: 400px;
+            margin: auto;
+            border-radius: 8px;
+        }
+
+        form input,
+        form button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        form button {
+            background: #ff6347;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background: #e5533d;
+        }
+
+        .contact {
+            background-color: rgb(189, 189, 225);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Delicious Bites Restaurant</h1>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <section>
+        <h2>Our Menu </h2>
+        <ol>
+
+
+            <li>Panner Tikka</li>
+            <li>Butter Chicken</li>
+            <li>Gulab Jamun</li>
+            <li>Mango Lassi</li>
+        </ol>
+    </section>
+    <div id="menu" class="menu">
+    <section>
+        <table>
+            <tr>
+                <th>Dish</th>
+                <th>Price</th>
+                <th>Availability</th>
+            </tr>
+            <tr>
+                <td>Paneer Tikka-</td>
+                <td>250</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Butter Chicken</td>
+                <td>350</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Gulab Jamun</td>
+                <td>120</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Mango Lassi</td>
+                <td>90</td>
+                <td>Available</td>
+            </tr>
+        </table>
+    </section>
+    </div>
+    <div id="contact" class="contact">
+    <h2>Book a Table </h2>
+    <form>
+        <lable for="name">Name</lable>
+        <input type="text" id="name" placeholder="Enter yoyur name "><br>
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date required"><br>
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" name="guests" min="1" required><br>
+        <button type="submit">Book Now</button>
+    </form>
+
+</div>
+
+</body>
+
+</html>
